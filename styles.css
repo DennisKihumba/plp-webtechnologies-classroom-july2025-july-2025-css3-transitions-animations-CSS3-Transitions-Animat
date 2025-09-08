@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f9f9f9;
+}
+
+h1, h2 {
+  color: #333;
+}
+
+/* Transition Example */
+.transition-box {
+  width: 100px;
+  height: 100px;
+  background: teal;
+  transition: transform 0.5s ease, background 0.5s ease;
+  margin-bottom: 20px;
+}
+
+.transition-box:hover {
+  transform: scale(1.2);
+  background: tomato;
+}
+
+/* Keyframe Animation */
+@keyframes bounce {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-100px); }
+  100% { transform: translateY(0); }
+}
+
+.animate-box {
+  width: 100px;
+  height: 100px;
+  background: royalblue;
+  margin: 10px 0;
+}
+
+.animate-box.bouncing {
+  animation: bounce 1s ease-in-out infinite;
+}
